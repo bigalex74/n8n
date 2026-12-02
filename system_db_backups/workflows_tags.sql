@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict 5b7NUcxalAZWkDB9UdZ6HyxxvXgGRsmiq5D4vjrCEUWt3XPByeeWuPUKMfe6xbT
+\restrict Gz1TAvdytTfgcrpxiE2h9trtRksdMtsndpgvusGqi6B9VcBDySTEE4NrKJ6cT0g
 
 -- Dumped from database version 16.13
 -- Dumped by pg_dump version 16.13
@@ -28,5 +28,5 @@ SET row_security = off;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 5b7NUcxalAZWkDB9UdZ6HyxxvXgGRsmiq5D4vjrCEUWt3XPByeeWuPUKMfe6xbT
+\unrestrict Gz1TAvdytTfgcrpxiE2h9trtRksdMtsndpgvusGqi6B9VcBDySTEE4NrKJ6cT0g
 
