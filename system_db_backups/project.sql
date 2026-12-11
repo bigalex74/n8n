@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict Dybi1UWh4IM6m29NKrix15hHc5q8H5o0KDvEaZMRrNJKQeCi6v69hSizdYtwfAh
+\restrict v0A1fB6dzxdYUHWefDnJ1bMIm5wh3mLrOCHOJl61DpOy76e4bavuqMnFV4gAeAq
 
 -- Dumped from database version 16.13
 -- Dumped by pg_dump version 16.13
@@ -29,5 +29,5 @@ INSERT INTO public.project VALUES ('laKLUPkuQseBWQhm', 'Алексей bigalex <
 -- PostgreSQL database dump complete
 --
 
-\unrestrict Dybi1UWh4IM6m29NKrix15hHc5q8H5o0KDvEaZMRrNJKQeCi6v69hSizdYtwfAh
+\unrestrict v0A1fB6dzxdYUHWefDnJ1bMIm5wh3mLrOCHOJl61DpOy76e4bavuqMnFV4gAeAq
 
