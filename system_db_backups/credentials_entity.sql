@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict CDB3Y7XLDjqaebvOPkpplMYwvKX7gjcZNdwFXp1UilG9g4ENEITU0r4BwVazoey
+\restrict bUUcHMef2OFrbdPQ4vw5h3w3xEbDbRUuuDdGChG6EC0nddc9P3P7oBZFBvmI3hZ
 
 -- Dumped from database version 16.13
 -- Dumped by pg_dump version 16.13
@@ -51,5 +51,5 @@ INSERT INTO public.credentials_entity VALUES ('OpenRouter account', 'U2FsdGVkX1/
 -- PostgreSQL database dump complete
 --
 
-\unrestrict CDB3Y7XLDjqaebvOPkpplMYwvKX7gjcZNdwFXp1UilG9g4ENEITU0r4BwVazoey
+\unrestrict bUUcHMef2OFrbdPQ4vw5h3w3xEbDbRUuuDdGChG6EC0nddc9P3P7oBZFBvmI3hZ
 
